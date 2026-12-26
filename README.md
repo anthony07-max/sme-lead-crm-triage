@@ -1,5 +1,7 @@
 # SME Lead-to-CRM & AI Quote/Booking Triage Pipeline
 
+**Live demo:** [sme-lead-crm-triage.onrender.com](https://sme-lead-crm-triage.onrender.com) (free Render instance; it may take up to a minute to wake after inactivity)
+
 > **All data in this project is synthetic / example data.** The 60 inbound enquiries are generated with a fixed
 > seed for three fictional East London service businesses (plumbing & heating, end-of-tenancy cleaning, and a
 > dental & aesthetic clinic). Customers, businesses and prices are made up, and the booking link is a placeholder.
