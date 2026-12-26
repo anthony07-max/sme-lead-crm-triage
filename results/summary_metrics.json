@@ -1,0 +1,110 @@
+{
+  "data_label": "SYNTHETIC - all enquiries are generated example data, not real customers",
+  "total_enquiries": 60,
+  "period_start": "2026-12-07 08:46:00",
+  "period_end": "2026-12-26 19:28:00",
+  "period_days": 20,
+  "enquiries_per_week": 21.0,
+  "by_channel": {
+    "whatsapp": 26,
+    "webform": 24,
+    "email": 10
+  },
+  "lead_score_breakdown": {
+    "hot": 31,
+    "warm": 15,
+    "cold": 14
+  },
+  "urgency_breakdown": {
+    "emergency": 17,
+    "standard": 28,
+    "flexible": 15
+  },
+  "urgent_leads_caught": 17,
+  "urgent_leads_caught_pct": 28.3,
+  "priority_queue_hot_or_emergency": 31,
+  "pipeline_value_min_gbp": 7600.0,
+  "pipeline_value_max_gbp": 15400.0,
+  "pipeline_value_midpoint_gbp": 11500.0,
+  "hot_pipeline_midpoint_gbp": 5780.0,
+  "pipeline_by_lead_score": {
+    "hot": {
+      "leads": 31,
+      "pipeline_min_gbp": 3850.0,
+      "pipeline_max_gbp": 7710.0,
+      "pipeline_mid_gbp": 5780.0
+    },
+    "warm": {
+      "leads": 15,
+      "pipeline_min_gbp": 2270.0,
+      "pipeline_max_gbp": 4445.0,
+      "pipeline_mid_gbp": 3357.5
+    },
+    "cold": {
+      "leads": 14,
+      "pipeline_min_gbp": 1480.0,
+      "pipeline_max_gbp": 3245.0,
+      "pipeline_mid_gbp": 2362.5
+    }
+  },
+  "by_niche": {
+    "dental_aesthetic_clinic": {
+      "leads": 18,
+      "emergency": 4,
+      "hot": 11,
+      "missing_info": 0,
+      "pipeline_mid_gbp": 2440.0
+    },
+    "end_of_tenancy_cleaning": {
+      "leads": 20,
+      "emergency": 2,
+      "hot": 6,
+      "missing_info": 10,
+      "pipeline_mid_gbp": 4780.0
+    },
+    "plumbing_heating": {
+      "leads": 22,
+      "emergency": 11,
+      "hot": 14,
+      "missing_info": 8,
+      "pipeline_mid_gbp": 4280.0
+    }
+  },
+  "missing_info_count": 18,
+  "missing_info_rate": 0.3,
+  "missing_info_rate_pct": 30.0,
+  "missing_field_counts": {
+    "postcode": 16,
+    "property_size": 5
+  },
+  "auto_drafted_replies": 60,
+  "sla_minutes_by_urgency": {
+    "emergency": [
+      15
+    ],
+    "standard": [
+      30,
+      120
+    ],
+    "flexible": [
+      240
+    ]
+  },
+  "admin_time_assumptions": {
+    "manual_minutes_per_enquiry": 8.0,
+    "review_minutes_per_enquiry_with_pipeline": 1.5,
+    "hourly_admin_cost_gbp": 14.5,
+    "note": "Illustrative assumptions for the ROI estimate, not measured timings."
+  },
+  "estimated_weekly_admin_hours_saved": 2.27,
+  "estimated_annual_admin_hours_saved": 118.3,
+  "estimated_annual_admin_cost_saved_gbp": 1715.35,
+  "admin_hours_manual_for_sample": 8.0,
+  "admin_hours_with_pipeline_for_sample": 1.5,
+  "extraction_accuracy_vs_synthetic_labels": {
+    "service_type": 1.0,
+    "urgency": 1.0,
+    "postcode": 1.0,
+    "note": "Compared with the hidden labels written by the synthetic generator. Accuracy on real customer messages would be lower and should be re-measured."
+  }
+}

@@ -1,0 +1,143 @@
+enquiry_id,received_at,channel,message,data_label,true_niche,true_service,true_urgency,true_postcode,true_postcode_precision,true_bedrooms
+ENQ-001,2026-12-07 08:46,email,"Subject: Plumbing enquiry
+
+Hello,
+
+Boiler broken, house freezing and baby at home. Can you come out today??
+
+Many thanks
+Emily","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_repair,emergency,,none,
+ENQ-002,2026-12-07 14:51,email,"Subject: Appointment enquiry
+
+Hi, how much does teeth whitening cost? Just looking into it for now
+
+Many thanks
+Josh","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,teeth_whitening,flexible,,none,
+ENQ-003,2026-12-08 09:49,whatsapp,"Hi, I think I need a filling, there's a small hole in a back tooth but no pain. Can I book in? RM6 5NP","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,filling,standard,RM6 5NP,full,
+ENQ-004,2026-12-08 18:17,webform,"Name: Daniel
+Message: Hi, my filling fell out and I'm in a lot of pain. Need to see a dentist asap please. E16 2QT Daniel","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_emergency,emergency,E16 2QT,full,
+ENQ-005,2026-12-09 08:09,webform,"Name: Grace
+Message: Hello, I'd like a quote to replace 3 old radiators, no hurry, maybe in the new year. E7 area","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,radiator,flexible,E7,district,
+ENQ-006,2026-12-09 13:59,whatsapp,"hi, i'm a landlord and need a gas safety certificate (cp12) for a flat before the new tenant moves in on wednesday. e7 8pq","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,gas_safety_certificate,standard,E7 8PQ,full,
+ENQ-007,2026-12-09 16:04,email,"Subject: Cleaning quote request
+
+Hello, how much to clean a double oven? It's quite greasy.
+
+Thanks,
+Priya","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,oven_clean,standard,,none,
+ENQ-008,2026-12-10 08:45,webform,"Name: Liam
+Message: hi how much for a deep clean of a 3 bed flat? flexible on dates","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,deep_clean,flexible,,none,3
+ENQ-009,2026-12-10 14:46,whatsapp,"hi, emergency - my cleaners cancelled and i hand back keys tmrw. need an end of tenancy clean for 2 bed asap. ig11 7qx","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,emergency,IG11 7QX,full,2
+ENQ-010,2026-12-11 10:13,whatsapp,burst pipe flooding the hallway!! can anyone come out now?? e63bb area,"SYNTHETIC - example enquiry, not a real customer",plumbing_heating,burst_pipe,emergency,E6 3BB,full,
+ENQ-011,2026-12-11 12:01,webform,"Name: Marcus
+Message: Hi, just planning ahead - will need an end of tenancy clean for my 3 bed flat sometime next month, no rush. IG1 4LT","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,flexible,IG1 4LT,full,3
+ENQ-012,2026-12-11 13:32,whatsapp,"hi, we've got a burst pipe in the bathroom and can't turn the water off properly. need an emergency plumber today please. postcode e16 2qt","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,burst_pipe,emergency,E16 2QT,full,
+ENQ-013,2026-12-11 16:54,whatsapp,"hello, could i get a price for an end of tenancy clean on a 2 bed house? need it done before friday.","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,,none,2
+ENQ-014,2026-12-11 18:44,webform,"Name: Josh
+Message: Hi, need carpets cleaned in 2 rooms and the stairs, part of moving out. IG11 7QX. Price?","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,carpet_clean,standard,IG11 7QX,full,
+ENQ-015,2026-12-12 07:10,whatsapp,"hi do you cover e7? looking for a plumber for a few small jobs around the flat, whenever you're free","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,general_plumbing,flexible,,none,
+ENQ-016,2026-12-12 08:39,whatsapp,"hi, just planning ahead - will need an end of tenancy clean for my 4 bed flat sometime next month, no rush. ig11 7qx","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,flexible,IG11 7QX,full,4
+ENQ-017,2026-12-12 14:38,webform,"Name: Liam
+Message: urgent - swelling on my gum and severe tooth pain, can I be seen today??","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_emergency,emergency,,none,
+ENQ-018,2026-12-13 08:04,webform,"Name: Kofi
+Message: Hi, how much is a check-up? Haven't been to the dentist in a while, no rush","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_checkup,flexible,,none,
+ENQ-019,2026-12-13 11:10,webform,"Name: Callum
+Message: Hi, looking to get my annual boiler service done at some point, no rush. How much do you charge? E12 6AB","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_service,flexible,E12 6AB,full,
+ENQ-020,2026-12-13 14:51,webform,"Name: Tom
+Message: Hi, kitchen sink is blocked and draining really slowly. Can you unblock it? E16 2QT thanks","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,blocked_drain,standard,E16 2QT,full,
+ENQ-021,2026-12-13 19:45,email,"Subject: Cleaning quote request
+
+Hello,
+
+Moving out Saturday and need a move out clean to get my deposit back. IG1 4LT. Thanks
+
+Best wishes
+Sarah","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,IG1 4LT,full,
+ENQ-022,2026-12-14 08:59,whatsapp,"Hi, I'd like a quote for composite bonding please, and how soon could I get an appoitment?","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,composite_bonding,standard,,none,
+ENQ-023,2026-12-14 16:52,whatsapp,"hi, do you do oven cleaning? would like it done at some point, no rush. i'm in e14","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,oven_clean,flexible,E14,district,
+ENQ-024,2026-12-15 08:17,webform,"Name: Aisha
+Message: Hello, boiler pressure keeps dropping every few days. I'd like to book a repair, I'm in E15 4QZ.","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_repair,standard,E15 4QZ,full,
+ENQ-025,2026-12-15 09:43,whatsapp,"Hello, looking for a tenancy clean quote please. thx","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,,none,
+ENQ-026,2026-12-15 14:21,whatsapp,"Hi, our boiler is showing an error code and there's no hot water. Need it fixed asap pls. E6 3BB. Thanks Jamal","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_repair,emergency,E6 3BB,full,
+ENQ-027,2026-12-15 16:36,webform,"Name: Daniel
+Message: hiya I can smell gas near the boiler in the kitchen, is this something you can check urgently? e14 5ab","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,gas_leak,emergency,E14 5AB,full,
+ENQ-028,2026-12-16 10:39,whatsapp,"Hi, looking for a one off deep clean, 1 bed, before family visit on Tuesday. E13 9JD thanks","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,deep_clean,standard,E13 9JD,full,1
+ENQ-029,2026-12-16 11:51,webform,"Name: Kofi
+Message: Hello, interested in composite bonding on my front teeth, just enquiring about prices for now. E14 9GH","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,composite_bonding,flexible,E14 9GH,full,
+ENQ-030,2026-12-16 20:17,whatsapp,"Hi, our boiler is showing an error code and there's no hot water. Need it fixed asap pls. E16 2QT. Thanks Kofi","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_repair,emergency,E16 2QT,full,
+ENQ-031,2026-12-17 09:17,whatsapp,"hi, i need an end of tenancy clean for my 3 bed flat, i'm moving out on tuesday. ig1 1ba. how much?","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,IG1 1BA,full,3
+ENQ-032,2026-12-17 18:17,email,"Subject: Appointment enquiry
+
+Hello, could I book a dental check up for next week please? E13 9JD thanks Leah
+
+Best wishes
+Leah","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_checkup,standard,E13 9JD,full,
+ENQ-033,2026-12-18 09:27,whatsapp,"hello, thinking about clear aligners, could you tell me the price and if there's a consultation fee? no rush","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,invisalign_consultation,flexible,,none,
+ENQ-034,2026-12-18 10:27,webform,"Name: Grace
+Message: Good morning, I have really bad toothache since last night, can't sleep. Do you have an emergency appointment today? E126AB","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_emergency,emergency,E12 6AB,full,
+ENQ-035,2026-12-18 16:46,webform,"Name: Yusuf
+Message: hi how much for a deep clean of a 1 bed flat? flexible on dates","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,deep_clean,flexible,,none,1
+ENQ-036,2026-12-19 09:35,whatsapp,"no heating and no hot water since last night, boiler keeps locking out. need someone urgent","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_repair,emergency,,none,
+ENQ-037,2026-12-19 17:17,whatsapp,"Hi, emergency - my cleaners cancelled and I hand back keys tmrw. Need an end of tenancy clean for 3 bed asap. E14 9GH","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,emergency,E14 9GH,full,3
+ENQ-038,2026-12-20 10:50,webform,"Name: Nadia
+Message: Hello, I'd like to book a hygienist appointment for a scale and polish. IG11 7QX","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,hygienist,standard,IG11 7QX,full,
+ENQ-039,2026-12-20 17:34,email,"Subject: Cleaning quote request
+
+Hello, could I get a price for an end of tenancy clean on a 3 bed house? Need it done before Monday.
+
+Thanks,
+Yusuf","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,,none,3
+ENQ-040,2026-12-21 08:45,whatsapp,"Hi, I'd like to book an Invisalign consultation. How much is the treatment roughly? e14 5ab thx","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,invisalign_consultation,standard,E14 5AB,full,
+ENQ-041,2026-12-21 17:22,webform,"Name: Ibrahim
+Message: Hello, could I book a dental check up for next week please? IG1 4LT thanks Ibrahim","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_checkup,standard,IG1 4LT,full,
+ENQ-042,2026-12-21 18:47,email,"Subject: Plumbing enquiry
+
+Hello,
+
+Water pouring through my ceiling from the flat above, think a pipe has burst!! please help asap
+
+Many thanks
+Leah","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,burst_pipe,emergency,,none,
+ENQ-043,2026-12-22 09:48,webform,"Name: Kofi
+Message: Hi, I need an end of tenancy clean before I move out on Saturday. Property is in IG11 7QX. Can you quote?","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,IG11 7QX,full,
+ENQ-044,2026-12-22 14:38,email,"Subject: Appointment enquiry
+
+Hi, how much is a check-up? Haven't been to the dentist in a while, no rush
+
+Many thanks
+Ben","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_checkup,flexible,,none,
+ENQ-045,2026-12-22 18:04,whatsapp,urgent - pipe burst in the loft and water is coming thru the light fitting. how quickly can u get here?,"SYNTHETIC - example enquiry, not a real customer",plumbing_heating,burst_pipe,emergency,,none,
+ENQ-046,2026-12-22 19:36,whatsapp,"hello, i'm interested in a deep clean for my flat. could you let me know prices and availability?","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,deep_clean,standard,,none,
+ENQ-047,2026-12-23 10:30,whatsapp,"Hi, looking for a one off deep clean, 3 bed, before family visit on Friday. e16 2qt thx","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,deep_clean,standard,E16 2QT,full,3
+ENQ-048,2026-12-23 13:22,whatsapp,"Hi, looking to book an end of tenancy cleaning for a 3-bedroom flat. Move out date is Friday. Postcode E12 6AB. Thanks Raj","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,E12 6AB,full,3
+ENQ-049,2026-12-23 17:14,webform,"Name: Lucy
+Message: hi how much for a boiler service? no rush just want an idea of price","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,boiler_service,flexible,,none,
+ENQ-050,2026-12-24 08:39,webform,"Name: Yusuf
+Message: Hello, looking for a tenancy clean quote please. Thanks","SYNTHETIC - example enquiry, not a real customer",end_of_tenancy_cleaning,end_of_tenancy_clean,standard,,none,
+ENQ-051,2026-12-24 13:18,webform,"Name: Kofi
+Message: Hello, I need a plumber to fit a new outside tap and fix a loose toilet. Can you give me a price?","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,general_plumbing,standard,,none,
+ENQ-052,2026-12-24 16:40,whatsapp,"Hello, I'd like to book a hygienist appoitment for a scale and polish. E6 3BB","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,hygienist,standard,E6 3BB,full,
+ENQ-053,2026-12-25 09:14,email,"Subject: Plumbing enquiry
+
+Hi, two radiators upstairs aren't heating up properly. Could an engineer come and bleed or fix them? RM65NP
+
+Kind regards,
+Amara","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,radiator,standard,RM6 5NP,full,
+ENQ-054,2026-12-25 12:16,webform,"Name: Leah
+Message: hiya there's a leak under the bathroom basin, dripping into the cupboard. Can someone come this week? E61AA","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,leak_repair,standard,E6 1AA,full,
+ENQ-055,2026-12-25 19:38,whatsapp,"hi, i'm interested in teeth whitening before my wedding. how much is it and can i book a consultation? ig1 1ba","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,teeth_whitening,standard,IG1 1BA,full,
+ENQ-056,2026-12-25 20:51,webform,"Name: Leah
+Message: Toilet blocked and overflowing!! sewage coming up, need someone urgently. We're in E6","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,blocked_drain,emergency,E6,district,
+ENQ-057,2026-12-26 08:06,email,"Subject: Appointment enquiry
+
+Hello,
+
+Tooth knocked loose playing football, in pain. Is there an emergency slot?
+
+Kind regards,
+Fatima","SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,dental_emergency,emergency,,none,
+ENQ-058,2026-12-26 09:41,webform,"Name: Omar
+Message: Good morning, I can smell gas near the boiler in the kitchen, is this something you can check urgently? E6 3BB","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,gas_leak,emergency,E6 3BB,full,
+ENQ-059,2026-12-26 11:35,webform,"Name: Hannah
+Message: Hello, I have a leak from the pipe behind the toilet, it's slowly getting worse. Can you give me a quote?","SYNTHETIC - example enquiry, not a real customer",plumbing_heating,leak_repair,standard,,none,
+ENQ-060,2026-12-26 19:28,whatsapp,hi whats the price for a scale and polish? whenever you have space. IG1,"SYNTHETIC - example enquiry, not a real customer",dental_aesthetic_clinic,hygienist,flexible,IG1,district,
